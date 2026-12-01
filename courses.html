@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10070b">
+<title>Kurslar — LEVEL Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261129-mobile-footer-layout">
+<link rel="stylesheet" href="courses.css?v=20261201-course-stage2">
+<link rel="stylesheet" href="reset-design.css?v=20261201-navfix-v3">
+</head>
+<body class="learning-page">
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+<header class="site-header learning-header">
+<a class="brand" href="index.html" aria-label="LEVEL Academy bosh sahifa"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"></a>
+<nav class="nav-links learning-nav"><a href="index.html">Bosh sahifa</a><a class="active" href="courses.html">Kurslar</a><a href="index.html#features">Imkoniyatlar</a></nav>
+<div class="nav-actions"><a class="button button-primary learning-header-cta" href="#courseList">Kursni tanlash <span class="arrow">↗</span></a><div class="mobile-header-actions">
+<button class="header-icon notification-toggle" id="notificationToggle" type="button" aria-label="Bildirishnomalar" aria-expanded="false">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg><span class="notification-dot"></span></button>
+<a class="header-icon profile-link" href="auth.html?mode=login" aria-label="Profilga kirish"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
+</div>
+<div class="notification-popover" id="notificationPopover" hidden><strong>Bildirishnomalar</strong><p>Hozircha yangi bildirishnoma yo‘q.</p></div></div></header>
+<main class="learning-main">
+<section class="learning-intro section-wrap">
+<div class="eyebrow"><span class="eyebrow-dot"></span> LEVEL ACADEMY · TA’LIM MARKAZI</div>
+<h1>Bilimni <em>amaliyotga</em><br>aylantiring.</h1>
+<p>Kursni tanlang, darslarni ketma-ket o‘rganing va o‘z rivojlanishingizni kuzatib boring.</p>
+<div class="learning-summary"><span><b>03</b> yo‘nalish</span><span><b>40+</b> rejalashtirilgan dars</span><span><b>100%</b> o‘z sur’atingizda</span></div>
+</section>
+<section class="course-catalog section-wrap" id="courseList">
+<div class="section-heading"><div><p class="section-kicker">KURS KATALOGI</p><h2>Keyingi <em>bosqichingiz.</em></h2></div><span class="catalog-note">Yo‘nalishni tanlang ↘</span></div>
+<div class="learning-course-grid" id="learningCourseGrid"></div>
+</section>
+<section class="lesson-workspace section-wrap" id="lessonWorkspace" hidden>
+<div class="workspace-top"><button class="back-courses" id="backCourses" type="button">← <span>Kurslarga qaytish</span></button><div class="workspace-course-name" id="workspaceCourseName"></div></div>
+<div class="workspace-layout">
+<div class="lesson-main">
+<div class="lesson-video" id="lessonVideo">
+<div class="video-orbit"></div><div class="video-play-mark">▶</div><span class="video-label">LEVEL ACADEMY · VIDEO DARS</span><p>Video dars materiali<br><small>Video havolasi admin tomonidan qo‘shiladi</small></p>
+</div>
+<div class="lesson-title-row"><div><p class="section-kicker" id="lessonEyebrow">1-DARS</p><h2 id="lessonTitle">Dars nomi</h2></div><button class="complete-lesson" id="completeLesson" type="button">✓ Darsni tugatdim</button></div>
+<p class="lesson-description" id="lessonDescription"></p>
+<div class="lesson-tabs" role="tablist"><button class="lesson-tab active" data-tab="about" role="tab">Dars haqida</button><button class="lesson-tab" data-tab="materials" role="tab">Materiallar</button><button class="lesson-tab" data-tab="questions" role="tab">Savollar</button></div>
+<div class="lesson-tab-content" id="lessonTabContent"></div>
+<div class="lesson-bottom-nav"><button id="prevLesson" type="button">← Oldingi dars</button><button id="nextLesson" type="button">Keyingi dars →</button></div>
+</div>
+<aside class="lesson-sidebar"><div class="sidebar-course-head"><span>KURS DASTURI</span><b id="sidebarProgress">0% bajarildi</b></div><div class="sidebar-progress"><i id="sidebarProgressBar"></i></div><div class="lesson-list" id="lessonList"></div></aside>
+</div>
+</section>
+</main>
+<footer class="footer section-wrap learning-footer"><a class="brand footer-brand" href="index.html"><img src="assets/level-academy-logo-white.svg" alt="LEVEL Academy" class="brand-full-logo"><span class="footer-brand-divider"></span><span class="footer-brand-slogan"><span>Imkoniyatlar</span> <em>bir manzilda.</em></span></a><nav class="footer-nav"><a href="index.html#courses">Kurslar</a><a href="index.html#about">Haqida</a><a href="index.html#features">Yordam</a><a href="index.html#start">Aloqa</a></nav><span class="copyright">© <span id="year"></span> LEVEL Academy. Barcha huquqlar himoyalangan.</span></footer>
+<script src="courses.js?v=20261201-course-stage2"></script>
+<nav class="anime-bottom-nav" aria-label="Mobil navigatsiya">
+<a class="bottom-nav-item" href="index.html#top" data-nav-section="top" aria-label="Bosh sahifa"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg></span><span class="bottom-nav-label">Bosh sahifa</span></a>
+<a class="bottom-nav-item is-active" href="courses.html" data-nav-page="courses" data-nav-section="courses" aria-label="Kurslar" aria-current="page"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5z"/><path d="M6 10v6c3.5 3 8.5 3 12 0v-6M22 8v7"/></svg></span><span class="bottom-nav-label">Kurslar</span></a>
+<a class="bottom-nav-item" href="index.html#features" data-nav-section="features" aria-label="Platforma"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></svg></span><span class="bottom-nav-label">Platforma</span></a>
+<a class="bottom-nav-item" href="index.html#start" data-nav-section="start" aria-label="Imkoniyatlar"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.9 6.1L22 9l-5 4.8 1.2 7.2L12 17.5 5.8 21l1.2-7.2L2 9l7.1-.9z"/></svg></span><span class="bottom-nav-label">Imkoniyatlar</span></a>
+<a class="bottom-nav-item" href="index.html#about" data-nav-section="about" aria-label="Haqida"><span class="bottom-nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.5v6M12 7.2h.01"/></svg></span><span class="bottom-nav-label">Haqida</span></a>
+</nav>
+<script src="script.js?v=20261201-navfix-v3"></script>
+</body></html>

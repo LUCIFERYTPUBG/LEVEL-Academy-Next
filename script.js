@@ -78,7 +78,7 @@ if(bottomNav){
 
  // Determine the active section from the viewport rather than stale observer entries.
  if(!isCoursesPage){
-  const sectionIds=["top","courses","features","start","about"];
+  const sectionIds=["top","courses","features","about"];
   const sections=sectionIds.map(id=>document.getElementById(id)).filter(Boolean);
   const updateActiveFromScroll=()=>{
    const anchorY=Math.min(window.innerHeight*.42,240);

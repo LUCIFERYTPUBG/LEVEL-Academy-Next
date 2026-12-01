@@ -97,7 +97,7 @@
 /* Header artwork: use the separately uploaded desktop/mobile anime panoramas */
 .site-header{
   background-color:#07112f!important;
-  background-image:linear-gradient(90deg,rgba(4,8,28,.32),rgba(4,8,28,.08) 52%,rgba(4,8,28,.22)),url("assets/LEVEL-header-desktop.png")!important;
+  background-image:linear-gradient(90deg,rgba(4,8,28,.32),rgba(4,8,28,.08) 52%,rgba(4,8,28,.22)),url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/LEVEL-header-desktop.png")!important;
   background-position:center center!important;
   background-size:cover!important;
   background-repeat:no-repeat!important;
@@ -111,7 +111,7 @@
 }
 @media(max-width:760px){
   .site-header{
-    background-image:linear-gradient(90deg,rgba(4,8,28,.3),rgba(4,8,28,.08) 55%,rgba(4,8,28,.22)),url("assets/LEVEL-header-mobile.png")!important;
+    background-image:linear-gradient(90deg,rgba(4,8,28,.3),rgba(4,8,28,.08) 55%,rgba(4,8,28,.22)),url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/LEVEL-header-mobile.png")!important;
     background-position:center center!important;
     background-size:cover!important;
   }

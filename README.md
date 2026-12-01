@@ -1,23 +1,24 @@
-# LEVEL Academy — Level Up Your Skills
+# LEVEL Academy — Next
 
-LEVEL Academy — o‘zbek tilidagi kompyuter savodxonligi ta’lim platformasi.
+LEVEL Academy platformasining yangi GitHub repozitoriyasi.
 
-## Hozirgi versiya
-GitHub Pages orqali ishga tushirish mumkin bo‘lgan responsive landing page.
-
-### Fayllar
-- `index.html` — sahifa tuzilishi va Uzbek UI
-- `style.css` — premium dark/burgundy dizayn va mobil moslashuv
-- `script.js` — sahifa uchun kichik JavaScript
+## Sayt fayllari
+- `index.html` — bosh sahifa
+- `auth.html`, `auth.css`, `auth.js` — kirish va ro‘yxatdan o‘tish
+- `courses.html`, `courses.css`, `courses.js` — kurslar va dars interfeysi
+- `dashboard.html`, `dashboard.css`, `dashboard.js` — o‘quvchi paneli
+- `style.css`, `fresh-ui.css`, `reset-design.css`, `header-nightscape.css` — dizayn va mobil navigatsiya
+- `script.js` — umumiy sahifa navigatsiyasi
 
 ## Ishga tushirish
-`index.html` faylini brauzerda oching yoki GitHub Pages yoqing:
-Repository → Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
+Repo rootidagi `index.html` ni statik sayt sifatida joylashtiring. Render uchun:
+- Branch: `main`
+- Root Directory: bo‘sh (repo root)
+- Build Command: bo‘sh yoki `echo "Static site"`
+- Publish Directory: `.`
 
-## Keyingi bosqichlar
-- Foydalanuvchi ro‘yxatdan o‘tishi va kirishi
-- Video dars playeri, progress va testlar
-- Admin panel va dars/video yuklash
-- Sertifikat tizimi va backend/database
+## Assetlar
+SVG logotiplar `assets/` ichida. Hozircha katta PNG anime fonlari va kurs rasmlari eski repozitoriyadagi `assets/` papkasidan raw GitHub URL orqali yuklanadi:
+https://github.com/LUCIFERYTPUBG/LEVEL-Academy/tree/main/assets
 
-**Eslatma:** hozirgi GitHub versiyasi — boshlang‘ich landing page. To‘liq kurs platformasi va backend hali ishlab chiqilishi kerak. Lovable’dagi loyiha agenti hozir kredit limiti sabab to‘xtagan.
+Shuning uchun eski repo assetlari hozircha o‘chirilmasin. PNG fayllarni ham Next repo ichiga ko‘chirish keyingi bosqichda to‘liq mustaqil qilish uchun kerak.

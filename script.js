@@ -66,7 +66,7 @@ if(bottomNav){
    if(!href)return;
    const destination=new URL(href,location.href);
    const samePage=destination.origin===location.origin&&destination.pathname===location.pathname;
-   if(!samePage||!destination.hash)return; // Let normal links navigate to other pages.
+   if(!samePage||!destination.hash)return; // Let links to other pages navigate normally.
    const target=document.getElementById(decodeURIComponent(destination.hash.slice(1)));
    if(!target)return;
    event.preventDefault();
@@ -78,7 +78,7 @@ if(bottomNav){
 
  // Determine the active section from the viewport rather than stale observer entries.
  if(!isCoursesPage){
-  const sectionIds=["top","courses","features","about"];
+  const sectionIds=["top","courses","features","about","footer"];
   const sections=sectionIds.map(id=>document.getElementById(id)).filter(Boolean);
   const updateActiveFromScroll=()=>{
    const anchorY=Math.min(window.innerHeight*.42,240);

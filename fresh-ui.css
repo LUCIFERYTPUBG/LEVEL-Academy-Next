@@ -112,7 +112,7 @@ button{font:inherit}
   border-radius:24px!important;overflow:visible!important;isolation:isolate!important;
   background:
    linear-gradient(90deg,rgba(5,10,29,.96) 0%,rgba(7,13,35,.78) 55%,rgba(5,10,29,.82) 100%),
-   url("assets/level_academy_learning_anime_bg.png") 64% 46%/cover no-repeat!important;
+   url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") 64% 46%/cover no-repeat!important;
   box-shadow:0 8px 28px rgba(0,0,0,.38),0 0 22px rgba(64,90,255,.10),
    inset 0 1px 0 rgba(255,255,255,.08)!important;
   backdrop-filter:blur(18px)!important;
@@ -144,7 +144,7 @@ button{font:inherit}
   border-bottom-color:rgba(255,53,95,.9)!important;border-radius:22px!important;
   background:
    linear-gradient(115deg,rgba(5,10,28,.97),rgba(8,14,37,.91)),
-   url("assets/level_academy_learning_anime_bg.png") 75% bottom/cover no-repeat!important;
+   url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") 75% bottom/cover no-repeat!important;
   box-shadow:0 20px 45px rgba(0,0,0,.55),0 0 24px rgba(68,80,255,.12)!important;
   backdrop-filter:blur(22px)!important;
  }
@@ -192,7 +192,7 @@ button{font:inherit}
  .site-header .nav-links{
   background:
    linear-gradient(90deg,rgba(5,9,25,.72) 0%,rgba(5,9,25,.44) 48%,rgba(5,9,25,.18) 100%),
-   url("assets/level-anime-background.png") 72% 68%/cover no-repeat!important;
+   url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") 72% 68%/cover no-repeat!important;
   background-color:#070d25!important;
   border-color:rgba(104,132,255,.82)!important;
   border-bottom-color:rgba(255,58,91,.92)!important;
@@ -232,7 +232,7 @@ button{font:inherit}
   border-bottom-color:rgba(255,55,96,.92)!important;border-radius:999px!important;
   background:
    linear-gradient(90deg,rgba(4,9,27,.88),rgba(7,12,34,.70) 55%,rgba(4,9,27,.86)),
-   url("assets/level-anime-background.png") 70% 58%/cover no-repeat!important;
+   url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") 70% 58%/cover no-repeat!important;
   box-shadow:0 10px 32px rgba(0,0,0,.55),0 0 22px rgba(93,93,255,.18),
    inset 0 1px 0 rgba(255,255,255,.10)!important;
   backdrop-filter:blur(18px) saturate(1.25)!important;

@@ -1226,9 +1226,9 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 
 /* LEVEL Academy — anime background artwork for the course/skills section */
 .courses{position:relative;isolation:isolate;}
-.courses::before{content:"";position:absolute;z-index:0;pointer-events:none;top:-54px;bottom:-54px;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,rgba(16,7,11,.92) 0%,rgba(16,7,11,.58) 24%,rgba(16,7,11,.48) 62%,rgba(16,7,11,.94) 100%),url("assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.9;}
+.courses::before{content:"";position:absolute;z-index:0;pointer-events:none;top:-54px;bottom:-54px;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,rgba(16,7,11,.92) 0%,rgba(16,7,11,.58) 24%,rgba(16,7,11,.48) 62%,rgba(16,7,11,.94) 100%),url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.9;}
 .courses>.section-heading,.courses>.course-grid{position:relative;z-index:1;}
-[data-theme="light"] .courses::before{background:linear-gradient(180deg,rgba(247,241,241,.92),rgba(247,241,241,.72) 25%,rgba(247,241,241,.72) 65%,rgba(247,241,241,.96)),url("assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.82;}
+[data-theme="light"] .courses::before{background:linear-gradient(180deg,rgba(247,241,241,.92),rgba(247,241,241,.72) 25%,rgba(247,241,241,.72) 65%,rgba(247,241,241,.96)),url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") center 46%/cover no-repeat;opacity:.82;}
 @media(max-width:760px){.courses::before{top:-36px;bottom:-36px;background-position:62% center;}}
 
 
@@ -1246,7 +1246,7 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 
 /* Seamless blend: softly feather the anime section into the hero above */
 .courses::before{
-  background-image:linear-gradient(180deg,rgba(16,7,11,0) 0%,rgba(16,7,11,.12) 9%,rgba(16,7,11,.42) 23%,rgba(16,7,11,.58) 48%,rgba(16,7,11,.82) 78%,rgba(16,7,11,.98) 100%),url("assets/level-anime-background.png")!important;
+  background-image:linear-gradient(180deg,rgba(16,7,11,0) 0%,rgba(16,7,11,.12) 9%,rgba(16,7,11,.42) 23%,rgba(16,7,11,.58) 48%,rgba(16,7,11,.82) 78%,rgba(16,7,11,.98) 100%),url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png")!important;
   background-size:100% 100%,cover!important;
   background-position:center,center 48%!important;
   background-repeat:no-repeat!important;
@@ -1254,7 +1254,7 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
   mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.35) 7%,#000 21%,#000 83%,transparent 100%)!important;
 }
 [data-theme="light"] .courses::before{
-  background-image:linear-gradient(180deg,rgba(247,241,241,0) 0%,rgba(247,241,241,.12) 9%,rgba(247,241,241,.42) 23%,rgba(247,241,241,.62) 48%,rgba(247,241,241,.84) 78%,rgba(247,241,241,.98) 100%),url("assets/level-anime-background.png")!important;
+  background-image:linear-gradient(180deg,rgba(247,241,241,0) 0%,rgba(247,241,241,.12) 9%,rgba(247,241,241,.42) 23%,rgba(247,241,241,.62) 48%,rgba(247,241,241,.84) 78%,rgba(247,241,241,.98) 100%),url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png")!important;
 }
 @media(max-width:760px){
   .courses::before{
@@ -1375,7 +1375,7 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 /* Keep the light-mode anime background exactly as the original asset.
    No ivory/white overlay, opacity fade, blend mode, or image filter. */
 html[data-theme="light"] .courses::before{
-  background-image:url("assets/level-anime-background.png") !important;
+  background-image:url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") !important;
   background-size:cover !important;
   background-position:center 48% !important;
   background-repeat:no-repeat !important;
@@ -1541,7 +1541,7 @@ html[data-theme="light"] .courses::before,
       rgba(247,241,241,.08) 68%,
       rgba(247,241,241,.24) 100%
     ),
-    url("assets/level-anime-background.png") !important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") !important;
   background-position:center 48% !important;
   background-size:cover !important;
   background-repeat:no-repeat !important;
@@ -1562,7 +1562,7 @@ html[data-theme="light"] .courses::before{
       rgba(247, 241, 241, .12) 72%,
       rgba(247, 241, 241, .34) 100%
     ),
-    url("assets/level-anime-background.png") center 48% / cover no-repeat !important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") center 48% / cover no-repeat !important;
   opacity:1 !important;
   filter:none !important;
   mix-blend-mode:normal !important;
@@ -1595,7 +1595,7 @@ html[data-theme="light"] .stats::before{
   height:390px!important;
   background-image:
     linear-gradient(180deg,rgba(25,5,17,.28) 0%,rgba(45,7,25,.14) 42%,rgba(247,241,241,0) 100%),
-    url("assets/level-anime-background.png")!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png")!important;
   background-size:100% 100%,cover!important;
   background-position:center,center 48%!important;
   background-repeat:no-repeat!important;
@@ -1651,7 +1651,7 @@ html[data-theme="light"] .courses::before,
       rgba(35, 5, 19, .38) 84%,
       rgba(28, 5, 17, .72) 100%
     ),
-    url("assets/level-anime-background.png") !important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level-anime-background.png") !important;
   background-size: 100% 100%, cover !important;
   background-position: center, center 48% !important;
   background-repeat: no-repeat !important;
@@ -2096,7 +2096,7 @@ html[data-theme="dark"] .hero h1 .hero-title-main {
   overflow:hidden!important;
   isolation:isolate!important;
   background-color:#170610!important;
-  background-image:url("assets/level_academy_header_background_clean.png")!important;
+  background-image:url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_anime_global_bg.png")!important;
   background-repeat:no-repeat!important;
   background-position:center center!important;
   background-size:cover!important;
@@ -2114,7 +2114,7 @@ html[data-theme="dark"] .hero h1 .hero-title-main {
 html[data-theme="light"] .site-header,
 html[data-theme="dark"] .site-header{
   background-color:#170610!important;
-  background-image:url("assets/level_academy_header_background_clean.png")!important;
+  background-image:url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_anime_global_bg.png")!important;
   background-position:center center!important;
   background-size:cover!important;
 }
@@ -2149,7 +2149,7 @@ html[data-theme="dark"] .site-header{
   pointer-events:none!important;
   background:
     linear-gradient(90deg,rgba(16,7,11,.92) 0%,rgba(16,7,11,.78) 38%,rgba(16,7,11,.62) 100%),
-    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") center/cover no-repeat!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") center/cover no-repeat!important;
   opacity:1!important;
 }
 .feature-section .feature-heading,
@@ -2244,7 +2244,7 @@ html[data-theme="dark"] .site-header{
 .about-art{
   background:
     linear-gradient(90deg,rgba(16,7,11,.10),rgba(16,7,11,.04)),
-    url("assets/level_academy_about_anime_bg.png") center/cover no-repeat!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_about_anime_bg.png") center/cover no-repeat!important;
   border:1px solid rgba(240,59,101,.18)!important;
   border-radius:22px!important;
   overflow:hidden!important;
@@ -2266,25 +2266,25 @@ html[data-theme="dark"] .site-header{
 body:before{
   background:
     linear-gradient(180deg,rgba(14,4,9,.76) 0%,rgba(16,5,11,.68) 38%,rgba(16,5,11,.82) 72%,rgba(16,5,11,.94) 100%),
-    url("assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
   background-attachment:fixed!important;
 }
 [data-theme="light"] body:before{
   background:
     linear-gradient(180deg,rgba(247,241,241,.82) 0%,rgba(247,241,241,.72) 42%,rgba(247,241,241,.86) 78%,rgba(247,241,241,.96) 100%),
-    url("assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_anime_global_bg.png") center center/cover no-repeat!important;
   background-attachment:fixed!important;
 }
 /* Use the new global artwork consistently behind the course section too */
 .courses::before{
   background:
     linear-gradient(180deg,rgba(16,7,11,.88) 0%,rgba(16,7,11,.52) 28%,rgba(16,7,11,.58) 68%,rgba(16,7,11,.94) 100%),
-    url("assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
 }
 [data-theme="light"] .courses::before{
   background:
     linear-gradient(180deg,rgba(247,241,241,.90),rgba(247,241,241,.70) 28%,rgba(247,241,241,.76) 68%,rgba(247,241,241,.96)),
-    url("assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
+    url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_anime_global_bg.png") center 46%/cover no-repeat!important;
 }
 
 /* Final CTA + footer: tighter spacing and keep decorative orbit away from content */
@@ -2321,7 +2321,7 @@ body:before{
 .cta-benefits span{display:flex;align-items:center;gap:8px;white-space:nowrap}
 .cta-benefits i{font-style:normal;color:var(--red2);font-size:15px}
 .cta-visual{position:relative;min-height:360px;border-radius:17px;overflow:hidden;isolation:isolate;
- background:url("assets/level_academy_about_anime_bg.png") center 48%/cover no-repeat;
+ background:url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_about_anime_bg.png") center 48%/cover no-repeat;
  border:1px solid rgba(240,59,101,.25);box-shadow:inset 0 0 60px rgba(10,3,8,.32)}
 .cta-visual:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,4,9,.02) 20%,rgba(12,4,9,.1) 45%,rgba(12,4,9,.85) 100%)}
 .cta-visual-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,5,10,.05),transparent 45%,rgba(16,5,10,.12))}
@@ -2379,7 +2379,7 @@ body:before{
  background:
   linear-gradient(90deg,rgba(15,4,10,.97) 0%,rgba(15,4,10,.91) 31%,rgba(15,4,10,.56) 52%,rgba(15,4,10,.08) 100%),
   linear-gradient(0deg,rgba(13,4,9,.94) 0%,rgba(13,4,9,.04) 26%,rgba(13,4,9,.08) 100%),
-  url("assets/level_academy_learning_anime_bg.png") center 48%/cover no-repeat!important;
+  url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") center 48%/cover no-repeat!important;
 }
 .cta-backdrop{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(14,4,9,.12),transparent 60%,rgba(14,4,9,.3))}
 .cta-content{width:min(760px,54%)!important;min-width:0!important;padding:0!important;align-items:flex-start!important;display:flex!important;flex-direction:column!important;position:relative!important;z-index:2!important}
@@ -2433,7 +2433,7 @@ body:before{
  .cta{min-height:0!important;padding:48px 22px 42px!important;margin-top:20px!important;background:
   linear-gradient(90deg,rgba(15,4,10,.91),rgba(15,4,10,.68)),
   linear-gradient(0deg,rgba(13,4,9,.92),rgba(13,4,9,.05) 55%),
-  url("assets/level_academy_learning_anime_bg.png") 62% center/cover no-repeat!important}
+  url("https://raw.githubusercontent.com/LUCIFERYTPUBG/LEVEL-Academy/main/assets/level_academy_learning_anime_bg.png") 62% center/cover no-repeat!important}
  .cta-content{width:100%!important}
  .cta-brand-pill{margin-bottom:23px!important}
  .cta h2{font-size:clamp(34px,9vw,46px)!important}
